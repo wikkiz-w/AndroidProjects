@@ -84,7 +84,7 @@ fun HelloPreview() {
             modifier = Modifier.fillMaxSize(),
             contentAlignment = Alignment.Center
         ){
-            Hello("Devil")
+            Hello("Wiskas")
         }
     }
 }
